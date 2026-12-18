@@ -4,7 +4,7 @@ import { sound } from './audio.js'
 export function createHeartsGallery({ stops, manifest, lightbox }) {
   const overlay = document.querySelector('#hearts-modal')
   const grid = document.querySelector('#hearts-grid')
-  const closeBtn = document.querySelector('#hearts-close')
+  const closeButtons = () => Array.from(overlay.querySelectorAll('.hearts-close'))
   let built = false
   let previousFocus = null
   let open = false
@@ -70,7 +70,7 @@ export function createHeartsGallery({ stops, manifest, lightbox }) {
     document.body.classList.add('overlay-open')
     open = true
     sound.sparkle()
-    closeBtn.focus()
+    closeButtons()[0]?.focus({ preventScroll: true })
   }
 
   function close() {
@@ -81,7 +81,7 @@ export function createHeartsGallery({ stops, manifest, lightbox }) {
     if (previousFocus?.focus) previousFocus.focus()
   }
 
-  closeBtn.addEventListener('click', close)
+  closeButtons().forEach((btn) => btn.addEventListener('click', close))
   overlay.addEventListener('click', (event) => {
     if (event.target === overlay) close()
   })

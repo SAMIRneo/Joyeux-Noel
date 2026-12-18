@@ -727,11 +727,17 @@ body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; bo
   overflow: hidden;
 }
 .hearts-close {
-  position: absolute; top: 18px; right: 18px; z-index: 5;
-  padding: 10px 18px; border-radius: 999px; border: 2px solid #fff;
-  background: var(--white); color: var(--pink-dark);
-  font-family: 'Quicksand', sans-serif; font-weight: 900; font-size: 14px;
-  box-shadow: var(--shadow);
+  position: absolute; top: 14px; right: 14px; z-index: 200;
+  min-width: 132px; min-height: 48px;
+  padding: 10px 20px; border-radius: 999px; border: 3px solid #fff;
+  background: var(--pink-dark); color: #fff;
+  font-family: 'Quicksand', sans-serif; font-weight: 900; font-size: 16px;
+  box-shadow: 0 8px 24px rgba(80, 20, 40, .45);
+  pointer-events: auto;
+}
+.hearts-close:active { transform: scale(.94); }
+.hearts-close-bottom {
+  top: auto; bottom: 16px; right: auto; left: 50%; transform: translateX(-50%);
 }
 .hearts-banner {
   position: absolute; top: 16px; left: 50%; transform: translateX(-50%); z-index: 5;
@@ -775,9 +781,10 @@ body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; bo
 @media (max-width: 600px) {
   .round-btn { width: 42px; height: 42px; flex-basis: 42px; font-size: 22px; }
   .heart-photo { width: min(var(--size), 23vw); height: min(var(--size), 23vw); }
-  .hearts-banner { font-size: 15px; }
+  .hearts-banner { font-size: 15px; top: 74px; }
   .hearts-banner small { font-size: 10px; }
-  .hearts-close { top: 12px; right: 12px; padding: 8px 12px; font-size: 12px; }
+  .hearts-close { min-width: 120px; min-height: 48px; font-size: 15px; }
+  .hearts-close-bottom { bottom: 20px; }
 }
 .modal-close {
   position: absolute; top: 12px; right: 14px; width: 36px; height: 36px;
