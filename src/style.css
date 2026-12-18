@@ -283,7 +283,7 @@ body[data-screen="code"] #hud { opacity: 0; pointer-events: none; transform: tra
   background: radial-gradient(circle, rgba(255, 249, 251, .95), rgba(255, 158, 190, 0) 70%);
   animation: heartBeat 5s ease-in-out infinite;
 }
-.bouquet { width: min(78%, 340px); position: relative; overflow: visible; z-index: 2; }
+.bouquet { width: min(78%, 340px); position: relative; overflow: visible; z-index: 5; }
 .bouquet-photo {
   height: auto; border-radius: 24px;
   filter: drop-shadow(0 18px 24px rgba(255, 107, 157, .22));
@@ -322,6 +322,16 @@ body[data-screen="code"] #hud { opacity: 0; pointer-events: none; transform: tra
   .flower-stage { min-height: 700px; }
   .bouquet { width: 400px; }
   .float-note { font-size: 15px; padding: 13px 20px; }
+}
+@media (max-width: 600px) {
+  .flower-stage { min-height: 540px; padding: 8px; }
+  .float-note { font-size: 10px; padding: 6px 8px; border-width: 2px; border-radius: 14px; max-width: 32%; box-shadow: 0 3px 0 rgba(255, 107, 157, .25), var(--shadow); }
+  .note-three, .note-four, .note-five, .note-six, .note-seven, .note-eight { display: none; }
+  .note-one { top: 2%; left: -4px; }
+  .note-two { top: 2%; right: -4px; }
+  .note-nine { bottom: 2%; left: -4px; }
+  .note-ten { bottom: 5%; right: -4px; }
+  .flower-caption { font-size: 14px; padding: 0 10px; }
 }
 
 /* ---------- 4. Souvenirs ---------- */
@@ -762,11 +772,8 @@ body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; bo
   90% { opacity: 1; }
   100% { transform: translate3d(var(--drift), 115vh, 0) rotate(calc(var(--rot) + 25deg)); opacity: 0; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .hearts-rain { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 12px; overflow-y: auto; align-content: start; padding: 70px 16px 20px; }
-  .heart-photo { position: relative; left: auto; width: 100%; height: auto; aspect-ratio: 1; animation: none !important; opacity: 1 !important; transform: none !important; }
-}
-@media (max-width: 480px) {
+@media (max-width: 600px) {
+  .heart-photo { width: min(var(--size), 23vw); height: min(var(--size), 23vw); }
   .hearts-banner { font-size: 15px; }
   .hearts-banner small { font-size: 10px; }
   .hearts-close { top: 12px; right: 12px; padding: 8px 12px; font-size: 12px; }
@@ -847,4 +854,6 @@ body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; bo
     scroll-behavior: auto !important;
   }
   .month-card { opacity: 1; transform: none; }
+  /* La pluie de cœurs reste animée même en mouvement réduit : c'est le cadeau. */
+  .heart-photo { animation-duration: var(--dur) !important; animation-iteration-count: infinite !important; }
 }
