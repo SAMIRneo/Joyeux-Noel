@@ -70,12 +70,19 @@ export function createLightbox(manifest) {
   }
 
   function onPointerDown(event) {
-    if (!open) return
+    if (!open || event.target.closest('button')) return
     pointerStart = { x: event.clientX, y: event.clientY }
   }
 
   function onPointerUp(event) {
-    if (!open || !pointerStart) return
+    if (!open) return
+    // Un appui sur les boutons (fermer / flèches) ne doit pas être pris
+    // pour un tap sur le fond, sinon la navigation ferme la galerie sur mobile.
+    if (event.target.closest('button')) {
+      pointerStart = null
+      return
+    }
+    if (!pointerStart) return
     const dx = event.clientX - pointerStart.x
     const dy = event.clientY - pointerStart.y
     pointerStart = null

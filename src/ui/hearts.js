@@ -39,6 +39,20 @@ export function createHeartsGallery({ stops, manifest, lightbox }) {
         </button>`
     }).join('')
 
+    // Sur tactile, on gèle le cœur dès le doigt posé : sinon il bouge sous le doigt.
+    grid.addEventListener('pointerdown', (event) => {
+      const btn = event.target.closest('.heart-photo')
+      if (btn) btn.style.animationPlayState = 'paused'
+    })
+    grid.addEventListener('pointerup', (event) => {
+      const btn = event.target.closest('.heart-photo')
+      if (btn) setTimeout(() => { btn.style.animationPlayState = '' }, 80)
+    })
+    grid.addEventListener('pointercancel', (event) => {
+      const btn = event.target.closest('.heart-photo')
+      if (btn) btn.style.animationPlayState = ''
+    })
+
     grid.addEventListener('click', (event) => {
       const btn = event.target.closest('.heart-photo')
       if (!btn) return

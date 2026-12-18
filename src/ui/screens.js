@@ -94,7 +94,7 @@ export function renderLetters(container, config) {
     stage.hidden = true
     hint.hidden = true
     reveal.hidden = false
-    window.scrollTo({ top: 0, behavior: 'instant' })
+    window.scrollTo({ top: 0, behavior: 'auto' })
   })
 }
 

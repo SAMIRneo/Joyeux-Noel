@@ -49,7 +49,7 @@ body {
   overflow-x: hidden;
 }
 body.overlay-open { overflow: hidden; }
-button { font: inherit; color: inherit; cursor: pointer; }
+button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 img { display: block; max-width: 100%; }
 h1, h2, h3 { font-family: 'Quicksand', 'Nunito', sans-serif; margin: 0; }
 .skip-link {
@@ -723,7 +723,7 @@ body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; bo
 /* Pluie de cœurs-photos */
 .heart-clip-def { position: absolute; width: 0; height: 0; overflow: hidden; }
 .overlay-hearts {
-  background: rgba(60, 30, 45, .24); backdrop-filter: blur(2px);
+  background: rgba(60, 30, 45, .24); backdrop-filter: none;
   overflow: hidden;
 }
 .hearts-close {
@@ -767,12 +767,13 @@ body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; bo
 }
 .heart-photo:active { scale: .92; }
 @keyframes heartFall {
-  0% { transform: translate3d(0, -25vh, 0) rotate(var(--rot)); opacity: 0; }
-  10% { opacity: 1; }
-  90% { opacity: 1; }
-  100% { transform: translate3d(var(--drift), 115vh, 0) rotate(calc(var(--rot) + 25deg)); opacity: 0; }
+  0% { transform: translate3d(0, -25vh, 0) rotate(var(--rot)); opacity: 0; visibility: hidden; }
+  10% { opacity: 1; visibility: visible; }
+  90% { opacity: 1; visibility: visible; }
+  100% { transform: translate3d(var(--drift), 115vh, 0) rotate(calc(var(--rot) + 25deg)); opacity: 0; visibility: hidden; }
 }
 @media (max-width: 600px) {
+  .round-btn { width: 42px; height: 42px; flex-basis: 42px; font-size: 22px; }
   .heart-photo { width: min(var(--size), 23vw); height: min(var(--size), 23vw); }
   .hearts-banner { font-size: 15px; }
   .hearts-banner small { font-size: 10px; }
