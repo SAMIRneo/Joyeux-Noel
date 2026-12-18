@@ -1,18 +1,18 @@
 @font-face {
   font-family: 'Nunito';
-  src: url('/fonts/nunito-latin.woff2') format('woff2');
+  src: url('../fonts/nunito-latin.woff2') format('woff2');
   font-weight: 400 900;
   font-display: swap;
 }
 @font-face {
   font-family: 'Quicksand';
-  src: url('/fonts/quicksand-latin.woff2') format('woff2');
+  src: url('../fonts/quicksand-latin.woff2') format('woff2');
   font-weight: 400 700;
   font-display: swap;
 }
 @font-face {
   font-family: 'Cormorant';
-  src: url('/fonts/cormorant-garamond-latin.woff2') format('woff2');
+  src: url('../fonts/cormorant-garamond-latin.woff2') format('woff2');
   font-weight: 400 700;
   font-display: swap;
 }
@@ -515,7 +515,7 @@ body.theme-dark .screen-why .btn {
 body.theme-dark .screen-why .btn-ghost { background: #1b1230; color: #f0dcae; box-shadow: 0 6px 0 #0d0819; }
 .screen-why::before {
   content: ''; position: absolute; inset: 0; z-index: -2;
-  background: url('/img/why-fond.webp') center top / cover no-repeat;
+  background: url('../img/why-fond.webp') center top / cover no-repeat;
   opacity: .3;
 }
 .screen-why::after {
