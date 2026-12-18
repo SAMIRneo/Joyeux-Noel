@@ -1,0 +1,19 @@
+{
+  "locked": "Il manque encore quelques cœurs avant d'ouvrir Noël…",
+  "letter": {
+    "title": "Ma lettre pour toi",
+    "text": "Le premier jour où tu m’as parlé, j’étais aigri, et je t’ai dit que toute la journée puait la merde. Mais depuis ce jour, chaque journée s’illumine de ta présence.\n\nJe remercie le ciel de m’avoir donné une étoile comme toi. Je t’aime fort, mon cœur, et je te veux à mes côtés pour toujours, comme un doudou. Gros bisous."
+  },
+  "gift": {
+    "title": "Ton cadeau",
+    "text": "Un petit cadeau, choisi pour toi : pas pour l’emballage, pas pour l’occasion, juste pour te voir sourire. Ouvre-le doucement, et souviens-toi que je t’offrirai toujours un peu plus que ce qu’il y a dans la boîte.",
+    "placeholder": "Ton cadeau t'attend…"
+  },
+  "question": {
+    "text": "Et maintenant, la seule question qui compte : tu veux être mon Noël pour toujours ?",
+    "yes": "Oui",
+    "ofCourse": "Évidemment oui"
+  },
+  "replay": "Revoir notre année",
+  "finalTitle": "Noël 2026"
+}

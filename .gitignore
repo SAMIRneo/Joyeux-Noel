@@ -1,0 +1,20 @@
+# Origines et données privées — jamais versionnées ni déployées
+photos/
+PROMPT_*.md
+
+# Dépendances et builds
+node_modules/
+dist/
+.vite/
+*.local
+
+# Fichiers système / archives
+*.zip
+*.mov
+*.mp4
+*.aae
+*.heic
+._*
+Thumbs.db
+.DS_Store
+.env*

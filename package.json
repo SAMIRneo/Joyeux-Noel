@@ -1,0 +1,19 @@
+{
+  "name": "pour-kalixta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "images": "node scripts/prepare-images.mjs && node scripts/prepare-fonds.mjs && node scripts/prepare-silhouettes.mjs",
+    "build": "npm run images && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "vite": "^6.0.11"
+  }
+}

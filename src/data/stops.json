@@ -1,0 +1,592 @@
+[
+  {
+    "id": "2025-10-octobre",
+    "month": "Octobre 2025",
+    "season": "autumn",
+    "decor": "school",
+    "scene": "Cour d'école au soleil doré, feuilles qui tombent",
+    "facts": [
+      "Première discussion devant l'école"
+    ],
+    "text": "On ne se connaissait pas. Notre première conversation, et je te faisais déjà rire.",
+    "thread": "together",
+    "heart": {
+      "x": 0.72,
+      "y": 0.62
+    },
+    "photos": [
+      {
+        "file": "IMG_0486.jpeg",
+        "aliases": [
+          "octobre 2026.jpeg"
+        ],
+        "alt": "Dessin sur une tablette représentant deux petites boules de suie",
+        "focus": "50% 45%",
+        "zoom": 1.5,
+        "flipX": false
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2025-11-novembre",
+    "month": "Novembre 2025",
+    "season": "autumn",
+    "decor": "city",
+    "scene": "Soirée en ville, brume bleutée et lampadaires",
+    "facts": [
+      "On devient amis",
+      "Films d'horreur à l'amphi"
+    ],
+    "text": "On se rapproche, on devient amis… et plus.",
+    "thread": "together",
+    "heart": {
+      "x": 0.24,
+      "y": 0.55
+    },
+    "photos": [
+      {
+        "file": "IMG_0657.jpeg",
+        "alt": "Personne bras croisés dans une salle de cours",
+        "optional": true
+      },
+      {
+        "file": "IMG_0756.jpeg",
+        "alt": "Table de laboratoire en verre avec un cœur dessiné",
+        "focus": "50% 40%"
+      },
+      {
+        "file": "IMG_3790.jpeg",
+        "alt": "Deux personnes qui marchent main dans la main de nuit",
+        "focus": "50% 45%",
+        "zoom": 1.12
+      }
+    ],
+    "quiz": "q-novembre"
+  },
+  {
+    "id": "2025-12-decembre",
+    "month": "Décembre 2025",
+    "season": "winter",
+    "decor": "tuileries",
+    "scene": "Jardin des Tuileries et grande roue illuminée la nuit",
+    "facts": [
+      "Premier rendez-vous",
+      "La grande roue",
+      "Premier bouquet"
+    ],
+    "text": "Notre premier rendez-vous aux Tuileries, et l’amour qui grandit.",
+    "thread": "together",
+    "heart": {
+      "x": 0.78,
+      "y": 0.38
+    },
+    "photos": [
+      {
+        "file": "IMG_0823.jpeg",
+        "alt": "Deux personnes assises le soir sous des guirlandes lumineuses",
+        "focus": "50% 50%",
+        "zoom": 1.25
+      },
+      {
+        "file": "705510ec-7178-4e82-9ae5-3cce471374d6.jpeg",
+        "alt": "Bouquet de roses orange et roses dans un papier kraft",
+        "focus": "50% 45%",
+        "zoom": 1.2
+      }
+    ],
+    "quiz": "q-decembre"
+  },
+  {
+    "id": "2026-01-janvier",
+    "month": "Janvier 2026",
+    "season": "winter",
+    "decor": "window",
+    "scene": "Nuit étoilée calme, fenêtre éclairée, intimité",
+    "facts": [
+      "Pas encore officiellement en couple"
+    ],
+    "text": "Pas encore en couple, mais l'amour grandit chaque jour.",
+    "thread": "together",
+    "heart": {
+      "x": 0.3,
+      "y": 0.7
+    },
+    "photos": [
+      {
+        "file": "IMG_1093.jpeg",
+        "alt": "Gros plan de deux visages vus d'en bas",
+        "focus": "50% 40%"
+      },
+      {
+        "file": "IMG_1124.jpeg",
+        "alt": "Main tendue avec une bague dorée en spirale",
+        "pair": "janvier-mains",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_1125.jpeg",
+        "alt": "Main tendue, même geste",
+        "pair": "janvier-mains",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_1134.jpeg",
+        "alt": "Selfie en manteau noir avec un sac à dos",
+        "optional": true
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-02-fevrier",
+    "month": "Février 2026",
+    "season": "winter",
+    "decor": "roses",
+    "scene": "Lumière rosée, pétales, roses éternelles qui brillent",
+    "facts": [
+      "Saint-Valentin",
+      "Des fleurs qui ne pourrissent pas"
+    ],
+    "text": "On n’a pas fêté la Saint-Valentin… mais je t’offre des fleurs qui ne pourrissent pas.",
+    "thread": "together",
+    "heart": {
+      "x": 0.7,
+      "y": 0.45
+    },
+    "photos": [
+      {
+        "file": "IMG_1203.jpeg",
+        "alt": "Roses en tissu satiné posées sur une table",
+        "focus": "50% 50%",
+        "zoom": 1.25
+      },
+      {
+        "file": "IMG_1215.jpeg",
+        "alt": "Cou avec une fine chaîne dorée",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_1230.jpeg",
+        "alt": "Deux personnes, un baiser sur la joue",
+        "focus": "50% 45%"
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-03-mars",
+    "month": "Mars 2026",
+    "season": "spring",
+    "decor": "flowers",
+    "scene": "Premières fleurs, lumière dorée, arche lumineuse",
+    "facts": [
+      "Le 11 mars : début du couple",
+      "31 mars : anniversaire d'Ilane"
+    ],
+    "text": "On se met officiellement en couple le 11 mars, et le 31 c'est l'anniv d'Ilane : premier bouquet pour lui.",
+    "thread": "together",
+    "heart": {
+      "x": 0.26,
+      "y": 0.5
+    },
+    "photos": [
+      {
+        "file": "IMG_1408.jpeg",
+        "alt": "Selfie sur un banc vert devant des immeubles",
+        "optional": true,
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_1448.jpeg",
+        "alt": "Selfie avec la main devant la bouche",
+        "focus": "50% 40%"
+      },
+      {
+        "file": "IMG_1465.jpeg",
+        "alt": "Deux sweats clairs en salle de cours",
+        "pair": "mars-cours",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_1466.jpeg",
+        "alt": "Même scène, l'une sourit",
+        "pair": "mars-cours",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3367.jpeg",
+        "alt": "Bouquet de roses jaunes et de fleurs blanches",
+        "focus": "50% 50%"
+      }
+    ],
+    "quiz": "q-mars"
+  },
+  {
+    "id": "2026-04-avril",
+    "month": "Avril 2026",
+    "season": "spring",
+    "decor": "seine",
+    "scene": "Bords de Seine au crépuscule, pont illuminé",
+    "facts": [
+      "On s'aime, c'est beau"
+    ],
+    "text": "On s’aime, et l’amour nous rend heureux.",
+    "thread": "together",
+    "heart": {
+      "x": 0.76,
+      "y": 0.6
+    },
+    "photos": [
+      {
+        "file": "IMG_1582.jpeg",
+        "alt": "Personne de dos qui cuisine",
+        "focus": "50% 50%"
+      },
+      {
+        "file": "IMG_1618.jpeg",
+        "alt": "Selfie au soleil, bras dessus bras dessous",
+        "focus": "50% 40%"
+      },
+      {
+        "file": "IMG_2065.jpeg",
+        "alt": "Au bord de l'eau à la tombée de la nuit, pont illuminé",
+        "pair": "avril-seine",
+        "focus": "50% 50%"
+      },
+      {
+        "file": "IMG_2069.jpeg",
+        "alt": "Même lieu, une personne sourit",
+        "pair": "avril-seine",
+        "focus": "50% 45%"
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-05-mai",
+    "month": "Mai 2026",
+    "season": "spring",
+    "decor": "sacrecoeur",
+    "scene": "Sacré-Cœur et Montmartre, ciel bleu puis pluie fine",
+    "facts": [
+      "Kalixta commence son stage",
+      "Ilane est en vacances"
+    ],
+    "text": "Tu commences ton stage, moi je n’ai rien.",
+    "thread": "together",
+    "heart": {
+      "x": 0.22,
+      "y": 0.58
+    },
+    "photos": [
+      {
+        "file": "IMG_2107.jpeg",
+        "alt": "Baiser sur la joue devant la basilique du Sacré-Cœur",
+        "focus": "50% 45%",
+        "zoom": 1.2
+      },
+      {
+        "file": "IMG_2240.jpeg",
+        "alt": "Personne en veste noire à capuche sous la pluie",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_2261.jpeg",
+        "alt": "Selfie dans la lumière dorée",
+        "focus": "50% 45%"
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-06-juin",
+    "month": "Juin 2026",
+    "season": "summer",
+    "decor": "party",
+    "scene": "Soirée tiède, gâteau et bougies pour le 13 juin",
+    "facts": [
+      "13 juin : anniversaire de Kalixta",
+      "Le téléphone d'Ilane a failli disparaître"
+    ],
+    "text": "Je travaille, tu travailles, la fatigue arrive. Mais le 13, c’est ton anniversaire, et je t’aime.",
+    "thread": "together",
+    "heart": {
+      "x": 0.74,
+      "y": 0.42
+    },
+    "photos": [
+      {
+        "file": "6449897C-1575-4E77-BBE5-569489608284.jpeg",
+        "alt": "Gâteau d'anniversaire avec des bougies",
+        "focus": "50% 55%"
+      },
+      {
+        "file": "IMG_2525.jpeg",
+        "alt": "Échange de regards sur un ciel bleu en contre-jour",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_2480.jpeg",
+        "alt": "Selfie miroir dans un ascenseur coloré",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_2570.jpeg",
+        "alt": "Grand sourire avec un plat de pâtes dans un restaurant",
+        "focus": "50% 50%",
+        "zoom": 1.15
+      },
+      {
+        "file": "IMG_2586.jpeg",
+        "alt": "Grand sourire dans le même restaurant",
+        "optional": true
+      },
+      {
+        "file": "668E4ED8-844B-4463-942A-BBBE3269F991.jpeg",
+        "alt": "Selfie miroir en tenue noire",
+        "optional": true
+      }
+    ],
+    "quiz": "q-juin"
+  },
+  {
+    "id": "2026-07-juillet",
+    "month": "Juillet 2026",
+    "season": "summer",
+    "decor": "eiffel",
+    "scene": "14 juillet, tour Eiffel illuminée, feux d'artifice discrets",
+    "facts": [
+      "14 juillet",
+      "Le fil se sépare après cette soirée"
+    ],
+    "text": "Je commence mon stage, pas toi. Mais le 14 juillet, soirée magique.",
+    "thread": "apart",
+    "heart": {
+      "x": 0.28,
+      "y": 0.44
+    },
+    "photos": [
+      {
+        "file": "IMG_2762.jpeg",
+        "alt": "Front contre front contre un mur en pierre, de nuit",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_2750.jpeg",
+        "alt": "Tour Eiffel illuminée au bout d'une rue pavée",
+        "focus": "50% 45%",
+        "zoom": 1.2
+      },
+      {
+        "file": "IMG_2742.jpeg",
+        "alt": "Selfie dans un vieux miroir en bois sculpté",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "feux-artifice.jpeg",
+        "alt": "Feux d’artifice dans le ciel nocturne",
+        "focus": "50% 50%"
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-08-aout",
+    "month": "Août 2026",
+    "season": "summer",
+    "decor": "fireflies",
+    "scene": "Nuit d'été, lucioles, deux fils séparés mais proches",
+    "facts": [
+      "Un été difficile, mais des moments ensemble"
+    ],
+    "text": "Le stage me fatigue. Je t’aime.",
+    "thread": "apart",
+    "heart": {
+      "x": 0.7,
+      "y": 0.66
+    },
+    "photos": [
+      {
+        "file": "IMG_2949.jpeg",
+        "alt": "Selfie miroir dans un hall d'immeuble",
+        "focus": "50% 45%",
+        "zoom": 1.2,
+        "flipX": true
+      },
+      {
+        "file": "IMG_2881.jpeg",
+        "alt": "Groupe de personnes dans la lumière dorée de fin de journée",
+        "optional": true
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-09-septembre",
+    "month": "Septembre 2026",
+    "season": "autumn",
+    "decor": "golden",
+    "scene": "Lumière dorée de rentrée, les deux fils se rejoignent",
+    "facts": [
+      "L'école reprend",
+      "On s'aime de plus belle"
+    ],
+    "text": "L’école reprend, la fatigue est trop… mais on s’aime.",
+    "thread": "rejoin",
+    "heart": {
+      "x": 0.24,
+      "y": 0.5
+    },
+    "photos": [
+      {
+        "file": "4C14C12E-BD77-48A9-B7DD-19A55B165611.jpeg",
+        "alt": "Selfie miroir dans une pièce aux murs carrelés verts",
+        "focus": "50% 55%"
+      },
+      {
+        "file": "IMG_3209.jpeg",
+        "alt": "Selfie de nuit en T-shirt blanc",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3294.jpeg",
+        "alt": "Selfie souriant en salle de classe",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3253.jpeg",
+        "alt": "Selfie en salle de classe",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3227.jpeg",
+        "alt": "Personne souriante dans une rame de métro",
+        "optional": true
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-10-octobre",
+    "month": "Octobre 2026",
+    "season": "autumn",
+    "decor": "halloween",
+    "scene": "Citrouilles, brume, lumières bleues et rouges",
+    "facts": [
+      "Fatigue de l'école",
+      "Halloween ensemble"
+    ],
+    "text": "Halloween ensemble.",
+    "thread": "together",
+    "heart": {
+      "x": 0.78,
+      "y": 0.55
+    },
+    "photos": [
+      {
+        "file": "IMG_3350.jpeg",
+        "alt": "Selfie miroir dans une salle de bain",
+        "focus": "50% 45%",
+        "zoom": 1.15
+      },
+      {
+        "file": "IMG_3485.jpeg",
+        "alt": "Selfie miroir avec un maquillage d'Halloween",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3500.jpeg",
+        "alt": "Deux fantômes en drap dans une lumière bleue",
+        "pair": "octobre-fantomes",
+        "focus": "50% 50%"
+      },
+      {
+        "file": "IMG_3502.jpeg",
+        "alt": "Deux fantômes assis sur un banc",
+        "pair": "octobre-fantomes",
+        "focus": "50% 50%"
+      },
+      {
+        "file": "DFBAFCA5-CC4A-48E2-82D9-D874EA7C7FD1.png",
+        "alt": "Selfie de nuit avec la tour Eiffel illuminée au fond",
+        "focus": "50% 45%"
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-11-novembre",
+    "month": "Novembre 2026",
+    "season": "autumn",
+    "decor": "restaurant",
+    "scene": "Pluie douce, néons chauds d'un restaurant japonais",
+    "facts": [
+      "Les stages approchent",
+      "L'école les rapproche"
+    ],
+    "text": "On s’adore, amour fous.",
+    "thread": "together",
+    "heart": {
+      "x": 0.26,
+      "y": 0.48
+    },
+    "photos": [
+      {
+        "file": "IMG_3645.jpeg",
+        "alt": "Personne qui regarde sur le côté, néons violets",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3701.jpeg",
+        "alt": "Deux visages côte à côte sous une couverture noire",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "IMG_3525.jpeg",
+        "alt": "Selfie avec un filtre moustache",
+        "optional": true
+      }
+    ],
+    "quiz": null
+  },
+  {
+    "id": "2026-12-decembre",
+    "month": "Décembre 2026",
+    "season": "winter",
+    "decor": "christmas",
+    "scene": "Neige, sapin, guirlandes — la scène finale",
+    "facts": [
+      "Noël, cette fois ensemble"
+    ],
+    "text": "Notre premier vrai Noël ensemble.",
+    "thread": "together",
+    "heart": {
+      "x": 0.5,
+      "y": 0.4
+    },
+    "photos": [
+      {
+        "file": "noel-1.jpeg",
+        "alt": "Personne sur une patinoire de Noël",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "noel-2.jpeg",
+        "alt": "Deux personnes sur une patinoire",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "noel-3.jpeg",
+        "alt": "Deux personnes sous des boules de Noël",
+        "focus": "50% 45%"
+      },
+      {
+        "file": "noel-4.jpeg",
+        "alt": "Guirlandes lumineuses au-dessus d’une place",
+        "focus": "50% 45%"
+      }
+    ],
+    "quiz": null
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "q-novembre": {
+    "question": "Quel genre de films regardiez-vous à l'amphi ?",
+    "choices": [
+      "Des films d'horreur",
+      "Des comédies romantiques",
+      "Des dessins animés",
+      "Des documentaires"
+    ],
+    "answer": 0,
+    "success": "Bonne mémoire — la réponse était bien là.",
+    "retry": "Pas tout à fait. Tu peux réessayer, il n'y a ni faute ni sanction."
+  },
+  "q-decembre": {
+    "question": "Quelle attraction a-t-on faite aux Tuileries ?",
+    "choices": ["La grande roue", "Le manège", "Les montagnes russes", "Le carrousel"],
+    "answer": 0,
+    "success": "Oui, la grande roue !",
+    "retry": "Ce n'est pas la bonne réponse — réessaie quand tu veux."
+  },
+  "q-mars": {
+    "question": "Quel jour êtes-vous devenus un couple ?",
+    "choices": ["Le 14 février", "Le 11 mars", "Le 31 mars", "Le 13 juin"],
+    "answer": 1,
+    "success": "Oui, le 11 mars.",
+    "retry": "Encore un essai — la bonne date est dans ce mois-là."
+  },
+  "q-juin": {
+    "question": "Qu'est-ce qui a failli disparaître au retour de l'anniversaire ?",
+    "choices": ["Un sac", "Des clés", "Le téléphone d'Ilane", "Le gâteau"],
+    "answer": 2,
+    "success": "C'est bien ça.",
+    "retry": "Pas tout à fait. Tu as le droit de réessayer."
+  }
+}
