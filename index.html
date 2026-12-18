@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFF4EC" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="description" content="Un petit cadeau de Noël rempli d’amour, pour Kalixta." />
+    <title>Joyeux Noël mon amour ♡</title>
+    <script type="module" crossorigin src="./assets/index-D-OLC2kw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CG_stwVs.css">
+  </head>
+  <body data-screen="code">
+    <svg class="heart-clip-def" aria-hidden="true" width="0" height="0">
+      <defs>
+        <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+          <path d="M0.5,0.96 C0.18,0.72 0,0.5 0,0.31 C0,0.1 0.21,0 0.5,0.24 C0.79,0 1,0.1 1,0.31 C1,0.5 0.82,0.72 0.5,0.96 Z" />
+        </clipPath>
+      </defs>
+    </svg>
+    <a class="skip-link" href="#app">Aller au contenu</a>
+
+    <div class="bg-layer" aria-hidden="true">
+      <div class="sky"></div>
+      <div class="checker"></div>
+      <div class="bokeh">
+        <i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i>
+        <i class="b b5"></i><i class="b b6"></i><i class="b b7"></i>
+      </div>
+      <canvas id="fx-canvas"></canvas>
+      <div class="garland garland-top">
+        <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+          <path d="M0 8 Q150 80 300 30 T600 30 T900 30 T1200 8" fill="none" stroke="#7FBF9A" stroke-width="5"/>
+          <g class="lights">
+            <circle cx="60" cy="34" r="5"/><circle cx="150" cy="52" r="5"/><circle cx="240" cy="47" r="5"/>
+            <circle cx="330" cy="30" r="5"/><circle cx="420" cy="32" r="5"/><circle cx="510" cy="35" r="5"/>
+            <circle cx="600" cy="30" r="5"/><circle cx="690" cy="32" r="5"/><circle cx="780" cy="35" r="5"/>
+            <circle cx="870" cy="30" r="5"/><circle cx="960" cy="33" r="5"/><circle cx="1050" cy="30" r="5"/>
+            <circle cx="1140" cy="20" r="5"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <header id="hud" aria-label="Navigation">
+      <button class="round-btn" id="home-btn" type="button" aria-label="Retour à l’accueil">♡</button>
+      <span class="hud-title">pour Kalixta</span>
+      <span class="hud-count" id="hud-count" aria-live="polite">0 / 15 souvenirs</span>
+      <button class="round-btn" id="hearts-btn" type="button" aria-label="Voir toutes nos photos en cœurs" aria-haspopup="dialog">💗</button>
+    </header>
+
+    <main id="app">
+      <!-- 1. Code secret -->
+      <section class="screen screen-code is-active" id="screen-code" aria-label="Code secret">
+        <div class="code-scene">
+          <div class="code-cinnamon" id="code-cinnamon" aria-hidden="true"></div>
+          <p class="eyebrow">Un cadeau rien que pour toi</p>
+          <h1 class="code-title">Enter Code <span class="title-heart">♥</span><span class="title-star">✦</span></h1>
+          <p class="code-hint">Indice : <span id="code-hint"></span></p>
+
+          <div class="code-dots" id="code-dots" role="group" aria-label="Code à quatre chiffres">
+            <span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span>
+          </div>
+
+          <div class="code-pad" id="code-pad" aria-label="Pavé numérique">
+            <button type="button" data-digit="1">1</button>
+            <button type="button" data-digit="2">2</button>
+            <button type="button" data-digit="3">3</button>
+            <button type="button" data-digit="4">4</button>
+            <button type="button" data-digit="5">5</button>
+            <button type="button" data-digit="6">6</button>
+            <button type="button" data-digit="7">7</button>
+            <button type="button" data-digit="8">8</button>
+            <button type="button" data-digit="9">9</button>
+            <button type="button" class="pad-action" data-clear aria-label="Effacer">♡</button>
+            <button type="button" data-digit="0">0</button>
+            <button type="button" class="pad-action" data-enter aria-label="Valider le code">✓</button>
+          </div>
+          <p class="code-foot">4 chiffres… et un peu de magie. ✨</p>
+        </div>
+      </section>
+
+      <!-- 2. Accueil -->
+      <section class="screen screen-home" id="screen-home" aria-label="Accueil">
+        <div class="home-hero">
+          <div class="hero-cinnamon" id="hero-cinnamon" aria-hidden="true"></div>
+          <p class="eyebrow">Noël 2026 · pour toi</p>
+          <h1 id="welcome-title"></h1>
+          <p class="hero-sub" id="welcome-sub"></p>
+          <div class="mini-garland" aria-hidden="true">🎄 ❄ 🎁 ✦ 🕯️ ✦ 🎁 ❄ 🎄</div>
+        </div>
+        <nav class="menu-grid" id="menu-grid" aria-label="Les cadeaux"></nav>
+        <p class="home-foot">Fait avec beaucoup d’amour par <span id="home-from"></span> ♡</p>
+      </section>
+
+      <!-- 3. Fleurs -->
+      <section class="screen screen-flowers" id="screen-flowers" aria-label="Fleurs pour toi">
+        <header class="screen-head">
+          <button class="back-btn" type="button" data-go="home" aria-label="Retour">‹ retour</button>
+          <p class="eyebrow">Un petit bouquet…</p>
+          <h1>flowers for you!</h1>
+        </header>
+        <div id="flower-content"></div>
+        <div class="screen-end"><button class="btn" type="button" data-go="home">Retour aux cadeaux ♡</button></div>
+      </section>
+
+      <!-- 4. Souvenirs -->
+      <section class="screen screen-memories" id="screen-memories" aria-label="Nos souvenirs">
+        <header class="screen-head">
+          <button class="back-btn" type="button" data-go="home" aria-label="Retour">‹ retour</button>
+          <p class="eyebrow">Notre album</p>
+          <h1>Our Memories</h1>
+        </header>
+        <div id="memory-content"></div>
+        <div class="screen-end"><button class="btn" type="button" data-go="home">Retour aux cadeaux ♡</button></div>
+      </section>
+
+      <!-- 5. Lettres -->
+      <section class="screen screen-letters" id="screen-letters" aria-label="Lettre d’amour et cadeaux">
+        <header class="screen-head">
+          <button class="back-btn" type="button" data-go="home" aria-label="Retour">‹ retour</button>
+          <p class="eyebrow">À ouvrir doucement</p>
+          <h1>Lettre d’amour et cadeaux</h1>
+        </header>
+        <div class="letters-stack" id="letter-content"></div>
+        <div class="screen-end"><button class="btn" type="button" data-go="home">Retour aux cadeaux ♡</button></div>
+      </section>
+
+      <!-- 6. Récap -->
+      <section class="screen screen-recap" id="screen-recap" aria-label="Récap de notre année">
+        <header class="recap-head">
+          <button class="back-btn" type="button" data-go="home" aria-label="Retour">‹ retour</button>
+          <div class="recap-cinnamon" id="recap-cinnamon" aria-hidden="true"></div>
+          <p class="eyebrow">Notre petite histoire</p>
+          <h1>Récap de notre année</h1>
+          <p class="recap-sub" id="recap-sub"></p>
+          <div class="mini-garland" aria-hidden="true">🎄 ❄ ♡ ✦ ❄ 🕯 ❄ ✦ ♡ ❄ 🎄</div>
+        </header>
+        <div class="timeline" id="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+        </div>
+        <div class="recap-end">
+          <p>Tous ces moments… et encore tellement à venir. ♡</p>
+          <button class="btn btn-big" type="button" data-go="final">Ouvrir mon dernier cadeau 🎁</button>
+        </div>
+      </section>
+
+      <!-- 7. Pourquoi je t'aime -->
+      <section class="screen screen-why" id="screen-why" aria-label="Pourquoi je t’aime">
+        <header class="screen-head">
+          <button class="back-btn" type="button" data-go="home" aria-label="Retour">‹ retour</button>
+          <p class="eyebrow">La liste (incomplète)</p>
+          <h1>Why I love you</h1>
+        </header>
+        <div id="why-content"></div>
+        <div class="screen-end"><button class="btn" type="button" data-go="home">Retour aux cadeaux ♡</button></div>
+      </section>
+
+      <!-- 8. Finale -->
+      <section class="screen screen-final" id="screen-final" aria-label="Noël 2026">
+        <div id="final-content"></div>
+      </section>
+    </main>
+
+    <!-- Pluie de cœurs-photos -->
+    <div id="hearts-modal" class="overlay overlay-hearts" role="dialog" aria-modal="true" aria-label="Pluie de nos souvenirs en cœurs" hidden>
+      <button class="hearts-close" type="button" aria-label="Fermer la pluie de cœurs">Fermer ✕</button>
+      <p class="hearts-banner">💗 une pluie de nos souvenirs 💗<br /><small>Clique sur un cœur pour voir la photo en grand</small></p>
+      <div class="hearts-rain" id="hearts-grid"></div>
+      <button class="hearts-close hearts-close-bottom" type="button" aria-label="Fermer la pluie de cœurs">Fermer ✕</button>
+    </div>
+
+    <!-- Popup : mauvais code -->
+    <div id="wrong-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="wrong-title" hidden>
+      <div class="modal-card wrong-card">
+        <div id="wrong-cinnamon" aria-hidden="true"></div>
+        <h2 id="wrong-title">Wrong Passcode!</h2>
+        <p>Oups… le petit chien est triste. Essaie encore, je t’attends. ♡</p>
+        <button class="btn" type="button" id="wrong-retry">Retry ♡</button>
+      </div>
+    </div>
+
+    <!-- Popup : lettre cachée dans le parchemin -->
+    <div id="why-letter-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="why-letter-title" hidden>
+      <div class="modal-card why-letter-card">
+        <button class="modal-close" id="why-letter-close" type="button" aria-label="Fermer la lettre">×</button>
+        <p class="eyebrow">✦ une lettre du mage ✦</p>
+        <h2 id="why-letter-title">Ma lettre pour toi</h2>
+        <div class="why-letter-text" id="why-letter-text"></div>
+        <p class="why-letter-sign" id="why-letter-sign"></p>
+      </div>
+    </div>
+
+    <!-- Popup : quiz -->
+    <div id="quiz-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="quiz-title" hidden>
+      <div class="modal-card quiz-card">
+        <button class="modal-close" type="button" id="quiz-close" aria-label="Fermer">×</button>
+        <p class="eyebrow">Un petit souvenir…</p>
+        <h2 id="quiz-title"></h2>
+        <div class="quiz-choices" id="quiz-choices"></div>
+        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <!-- Lightbox photos -->
+    <div id="lightbox" class="overlay overlay-lightbox" role="dialog" aria-modal="true" aria-label="Photos" hidden>
+      <button class="lb-close" id="lb-close" type="button" aria-label="Fermer les photos">Fermer ✕</button>
+      <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Photo précédente">‹</button>
+      <div class="lb-stage" id="lb-stage"></div>
+      <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Photo suivante">›</button>
+      <p class="lb-counter" id="lb-counter" aria-live="polite"></p>
+    </div>
+
+    <noscript>Ce petit cadeau a besoin de JavaScript pour s’ouvrir. ♡</noscript>
+  </body>
+</html>
